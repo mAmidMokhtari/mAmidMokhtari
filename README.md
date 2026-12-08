@@ -6,11 +6,12 @@
 </p>
 
 <p align="center">
-  <a href="https://www.amid7mokhtari.me" target="_blank" rel="noopener noreferrer">
-    <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-amid7mokhtari.me-f59e0b?style=for-the-badge" />
+  <a href="https://www.amid7mokhtari.me">
+    <img alt="Portfolio: amid7mokhtari.me" height="32" src="https://img.shields.io/badge/Portfolio-amid7mokhtari.me-f59e0b?style=for-the-badge&labelColor=111827&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8%2BPHBhdGggZD0iTTIgMTJoMjAiLz48cGF0aCBkPSJNMTIgMmExNSAxNSAwIDAgMSAwIDIwYTE1IDE1IDAgMCAxIDAtMjB6Ii8%2BPC9zdmc%2B" />
   </a>
-  <a href="https://www.amid7mokhtari.me/amid-mokhtari-cv.pdf" target="_blank" rel="noopener noreferrer">
-    <img alt="Download resume (PDF)" src="https://img.shields.io/badge/Resume-Download-green?style=for-the-badge&logo=adobeacrobat&logoColor=white" />
+  &nbsp;&nbsp;
+  <a href="https://www.amid7mokhtari.me/amid-mokhtari-cv.pdf">
+    <img alt="Resume: download PDF" height="32" src="https://img.shields.io/badge/Resume-Download_PDF-f59e0b?style=for-the-badge&labelColor=111827&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0xMiAzdjEyIi8%2BPHBhdGggZD0iTTcgMTBsNSA1IDUtNSIvPjxwYXRoIGQ9Ik01IDIxaDE0Ii8%2BPC9zdmc%2B" />
   </a>
 </p>
 
